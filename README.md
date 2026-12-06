@@ -17,7 +17,7 @@
 
 <img width="86" alt="Untitled391_20261118022032" src="https://github.com/user-attachments/assets/1d41dd49-49e9-43c2-a4f2-262dd14316cb" />
 
-[新book](https://sweetestrum.atabook.org) $${\color{#963743} ❤︎  }$$[guns](https://guns.lol/fragileflaws)
+[新book](https://sweetestrum.atabook.org) $${\color{#963743} ❤︎  }$$[strawpage](https://sweetestrum.straw.page)
 
 </I></sub>
   <details>
