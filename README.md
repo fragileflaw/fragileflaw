@@ -18,60 +18,6 @@
 <img width="86" alt="Untitled391_20261118022032" src="https://github.com/user-attachments/assets/1d41dd49-49e9-43c2-a4f2-262dd14316cb" />
 
 [新book](https://sweetestrum.atabook.org) $${\color{#963743} ❤︎  }$$[strawpage](https://sweetestrum.straw.page)
-
-</I></sub>
-  <details>
-  <summary>$\color{#6C5353}{\texttt{ ɓყเ }}$</summary>
-    <I><sub> $${\color{#A8ADAC}ㅤmostlyㅤ𝙨electiveㅤmuteㅤ,ㅤnon-verbal  }$$ 
-      <br> 
-    $${\color{#606167}ㅤalwaysㅤofftbㅤbutㅤupㅤtoㅤchat!}$$ 
-      <br>
-    $${\color{#A8ADAC}ㅤveryㅤobliviousㅤ+ㅤbadㅤcomprehensionㅤTT}$$
-      <br>
-    $${\color{#606167}ㅤidmㅤshippingㅤ+ㅤmatchingㅤjsㅤdon'tㅤbeㅤweirdddㅤabtㅤit}$$ 
-      <br>
-    $${\color{#A8ADAC}ㅤc*hㅤ+ㅤintㅤalwaysㅤenc!}$$ 
-      <br>
-    $${\color{#606167}ㅤalwaysㅤaskㅤ4ㅤsocials}$$ 
-      <br>
-    </I></sub>
-    </details>
-      
-  <details>
-  <summary>$\color{#5A2828}{\texttt{ ιηт }}$</summary>
-    <I><sub> 
-    $${\color{#A8ADAC}ㅤsameㅤintㅤ+ㅤfandoms}$$ 
-      <br>
-    $${\color{#606167}ㅤmoonㅤknightㅤenjoyers }$$
-      <br>
-    $${\color{#A8ADAC}ㅤmarvelㅤrivalsㅤplayersㅤ(plsㅤcarry meㅤ,ㅤmaybe)}$$ 
-      <br>
-    $${\color{#606167}ㅤreallyㅤloveㅤoscarㅤisaacㅤcharactersㅤ+ㅤshowsㅤ,ㅤplsㅤplsㅤintㅤwㅤme >.<}$$ 
-      <br>
-    ${\color{#963743}\text{jake yumeㅤ,ㅤdblsㅤfeelㅤfreeㅤtoㅤint!}}$ 
-      <br>
-    ${\color{#B3B9BF}\text{(but pls don't make it a competition, drains me sm)}}$ 
-      <br>
-    </I></sub>
-    </details>
-      <details>
-
-        
-  <summary>$\color{#6C5353}{\texttt{ ∂ηι }}$</summary>
-      <I><sub>$${\color{#A8ADAC}ㅤ-ㅤ14ㅤ,ㅤorㅤjsㅤiwec}$$
-        <br>
-      $${\color{#606167}ㅤbasicㅤDNI}$$
-        <br>
-      $${\color{#A8ADAC}ㅤICEㅤ+ㅤAIㅤ+ㅤPaxㅤSilicaㅤsupporters}$$
-        <br>
-      $${\color{#606167}ㅤweirdosㅤ,ㅤyuck}$$
-        <br>
-      $${\color{#A8ADAC}ㅤifㅤIㅤfitㅤurㅤdni!}$$
-        <br>
-      $${\color{#606167}ㅤiㅤblockㅤ+ㅤhideㅤfreely}$$
-        <br>
-      </I></sub>
-    </details>
   
   <details>
   <summary>$\color{#5A2828}{\texttt{ αωαя∂ѕ }}$</summary>
