@@ -17,7 +17,7 @@
 
 <img width="86" alt="Untitled391_20261118022032" src="https://github.com/user-attachments/assets/1d41dd49-49e9-43c2-a4f2-262dd14316cb" />
 
-[新book](https://sweetestrum.atabook.org) $${\color{#963743} ❤︎  }$$[strawpage](https://sweetestrum.straw.page)
+[新book](https://sweetestrum.atabook.org) $${\color{#963743} ❤︎  }$$[strawpage](https://sweetestrum.straw.page) $${\color{#963743} ❤︎  }$$[colormytree](https://colormytree.me/2026/01M998R5NFVWAKYNS6FCFGNGMN)
   
   <details>
   <summary>$\color{#5A2828}{\texttt{ αωαя∂ѕ }}$</summary>
