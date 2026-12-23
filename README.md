@@ -1,6 +1,5 @@
 <div align="center"/>
 
-  <img height="455" align="left" alt="Untitled377_20261029104856" src="https://github.com/user-attachments/assets/e2cbb4d7-827d-41b8-9f93-ed168b712392" />
 <table>
   <tr>
     <td> 
