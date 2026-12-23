@@ -1,5 +1,3 @@
-<div align="center"/>
-
 <table>
   <tr>
     <td> 
@@ -31,6 +29,4 @@
   </tr>
   </tr>
 </table>
-  
-<p align="left"><I><sub>  ${\color{#B3B9BF}\text{@ac by⠀⠀}}$ ${\color{#963743}me }$<br> </I></sub>
 
