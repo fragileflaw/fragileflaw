@@ -20,11 +20,11 @@
   
   <details>
   <summary>$\color{#5A2828}{\texttt{ αωαя∂ѕ }}$</summary>
- <a href="https://github.com/ponytowns-rewards"> 𝘱t's 𝖬r. Knight.ᐟ </a><br>
+ <sub><a href="https://github.com/ponytowns-rewards"> 𝘱t's 𝖬r. Knight.ᐟ </a><br>
  <a href="https://github.com/pt-everypony"> 𝘱t's Zodiac.ᐟ </a><br>
  <a href="https://github.com/pt-everypony"> 𝘱t's Jake Lockley's yume.ᐟ </a><br>
- <a href="https://github.com/pt-fandom"> 𝘱t's Argos.ᐟ </a><br>
- <a href="https://github.com/pt-fandom"> 𝘱t's Sebastian (SDV).ᐟ </a><br>
+ <a href="https://github.com/pt-fandom"> 𝘱t's Argos.ᐟ </a>, <a href="https://github.com/PT-LIMINAL-TITLES"> II. </a><br>
+ <a href="https://github.com/pt-fandom"> 𝘱t's Sebastian (SDV).ᐟ </a></sub> <br>
     
   </details>
 
